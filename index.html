@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tuner</title>
+  </head>
+  <body>
+    <div id="app" class="app-layout">
+      <header>tuner</header>
+      <main>
+        <button id="start" name="start" class="start-btn">start tuner 🎸</button>
+        <div class="container" hidden>
+          <div class="controls-container">
+            <select name="audio-input" id="audio-input"></select>
+          </div>
+          <div class="canvas-container">
+            <canvas id="canvas"></canvas>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <div>© 2026 Andrew Gentile</div>
+        <div>Made in 🏴󠁧󠁢󠁳󠁣󠁴󠁿</div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+:root {
+  font-family: system-ui;
+  --max-width: 640px;
+  --max-height: 160px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100dvh;
+}
+
+button,
+select,
+canvas {
+  border-radius: 1rem;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1rem;
+}
+
+header {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.start-btn {
+  padding: 1rem;
+  font-size: 1.5rem;
+}
+
+.container {
+  flex: 1;
+  gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  min-width: 0;
+}
+
+.container[hidden] {
+  display: none;
+}
+
+.controls-container,
+.canvas-container {
+  width: 100%;
+  max-width: var(--max-width);
+}
+
+.canvas-container {
+  height: 100%;
+  max-height: var(--max-height);
+}
+
+canvas {
+  display: block;
+  padding: 1rem;
+  background-color: black;
+}
