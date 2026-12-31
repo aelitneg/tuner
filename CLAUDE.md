@@ -20,10 +20,13 @@ pnpm dev        # vite dev server
 pnpm build      # → dist/
 pnpm preview    # serve the built output
 pnpm test       # vitest
-pnpm dev --host # LAN access for phone testing — see HTTPS note below
+pnpm dev:lan    # HTTPS dev server on the LAN for phone testing — see HTTPS note below
+pnpm lint       # oxlint (lint:fix to apply fixes)
+pnpm format     # oxfmt, writes in place (format:check to only check)
 ```
 
-Tests run in Node with Vitest. There is no linter.
+Tests run in Node with Vitest. Linting is oxlint (`.oxlintrc.json`) and formatting is oxfmt
+(`.oxfmtrc.json`).
 
 ## Structure
 

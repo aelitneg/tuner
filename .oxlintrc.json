@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["unicorn", "oxc", "vitest"],
+  "categories": { "correctness": "error" },
+  "rules": { "no-undef": "error" },
+  "env": { "builtin": true },
+  "overrides": [
+    {
+      "files": ["src/main.js", "src/lib/engine.js"],
+      "env": { "browser": true }
+    },
+    {
+      "files": ["src/lib/pitch-processor.js"],
+      "globals": {
+        "AudioWorkletProcessor": "readonly",
+        "registerProcessor": "readonly",
+        "sampleRate": "readonly"
+      }
+    }
+  ]
+}

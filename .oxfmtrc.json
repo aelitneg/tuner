@@ -1,0 +1,8 @@
+{
+  "jsdoc": true,
+  "singleQuote": true,
+  "sortPackageJson": {
+    "sortScripts": true
+  },
+  "sortImports": {}
+}
