@@ -227,9 +227,6 @@ Cache headers:
 # public/_headers
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
-
-/index.html
-  Cache-Control: no-cache
 ```
 
 Everything under `/assets/` is content-hashed by Vite — including the worklet chunk, provided
