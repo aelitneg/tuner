@@ -126,6 +126,13 @@ startBtn.addEventListener('click', async () => {
 
   // Start the animation
   requestAnimationFrame(draw);
+
+  getWakeLock();
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      getWakeLock();
+    }
+  });
 });
 
 /** @type {HTMLSelectElement} */
@@ -133,3 +140,17 @@ const audioInputSel = document.getElementById('audio-input');
 audioInputSel.addEventListener('change', async ({ target }) => {
   setAudioInput(target.value);
 });
+
+/** @type {WakeLockSentinel | null} */
+let wakeLock = null;
+
+/** Acquire a wake lock for the current device. */
+async function getWakeLock() {
+  if (wakeLock && !wakeLock.released) return;
+
+  try {
+    wakeLock = await navigator.wakeLock.request();
+  } catch (error) {
+    console.warn('Unable to acquire WakeLock:', error);
+  }
+}
